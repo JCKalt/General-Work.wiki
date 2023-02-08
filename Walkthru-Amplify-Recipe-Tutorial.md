@@ -8,6 +8,8 @@ I had the recipe model setup with 2 records exactly as in the demo video but the
 
 I also discovered that creating the dataset would not allow the ingredients string or steps string to be entered as markdown. Found out that switching Content endpoint suffix from data-management to content fixed this problem.
 
+Here was the github report / discussion: https://github.com/aws-amplify/amplify-studio/issues/815
+
 The steps here represent starting fresh again after deleting the application.
 
 # Steps
